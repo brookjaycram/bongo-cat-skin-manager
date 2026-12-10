@@ -1,0 +1,16 @@
+bongo-cat-skin
+bongo-cat-skin-windows
+bongo-cat-skin-offline
+bongo-cat-skin-tool
+bongo-cat-windows
+bongo-cat-offline
+bongo-cat-tool
+bongo-cat
+skin-manager
+custom-skins
+desktop-toy
+bongo-cat-skin-save-editor
+bongo-cat-skin-config-editor
+bongo-cat-skin-profile-manager
+bongo-cat-skin-manager
+bongo-cat-skin-manager-windows

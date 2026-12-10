@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brookjaycram.github.io/bongo-cat-skin-manager/sitemap.xml
